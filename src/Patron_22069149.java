@@ -52,4 +52,9 @@ public class Patron_22069149 {
 	public void returnBook() {
 		numOfBooksBorrowed--;
 	}
+	
+	@Override
+	public String toString() {
+		return "Patron Name: " + patronName + "\nPatron ID: " + patronID + "\nNumber of Books were borrowed: " + numOfBooksBorrowed;
+	}
 }
